@@ -1,0 +1,90 @@
+export const tr = {
+  nav: {
+    services: "Hizmetler",
+    portfolio: "Portföy",
+    howItWorks: "Nasıl Çalışır",
+    contact: "İletişim",
+    demo: "Demo İste",
+  },
+  hero: {
+    label: "Yapay Zeka & Otomasyon Ajansı",
+    titleStart: "İşini ",
+    titleItalic: "yapay zeka",
+    titleEnd: " ile büyüt.",
+    subtext: "WhatsApp otomasyonu, AI video üretimi ve amaca yönelik yapay zeka çözümleri. İşletmeniz için fark yaratan dijital sistemler.",
+    primaryCta: "Demo İste",
+    secondaryCta: "Nasıl Çalışır?",
+    badges: ["WhatsApp AI", "AI Video", "Otomasyon", "Akıllı Asistan", "AI Render", "Chatbot"],
+  },
+  stats: {
+    stat1: { value: "48s", label: "Demo Hazırlama Süresi" },
+    stat2: { value: "7/24", label: "AI Uptime" },
+    stat3: { value: "3x", label: "Daha Fazla Lead" },
+  },
+  services: {
+    title: "Ne yapıyoruz?",
+    card1: {
+      title: "WhatsApp AI Botu",
+      desc: "Tüm sektörler için 7/24 kesintisiz müşteri etkileşimi, randevu ve talep yönetimi. Sezon boyunca yorulmayan akıllı asistan.",
+      badge: "Tüm Sektörler",
+      link: "Demo Gör →",
+    },
+    card2: {
+      title: "AI Video Üretimi",
+      desc: "İnşaatın başından bitimine sinematik tanıtım videoları. Runway ML ve Kling AI ile üretilir.",
+      badge: "Emlak & İnşaat",
+      link: "Örnekleri Gör →",
+    },
+    card3: {
+      title: "Arsai — AI Görselleştirme",
+      desc: "Boş arsa fotoğrafından render kalitesinde villa görseli. Satış öncesi müşteriyi ikna et.",
+      badge: "AI Renders",
+      link: "Nasıl Çalışır →",
+    },
+    card4: {
+      title: "AI & İş Otomasyonları",
+      desc: "Personel yükünü azaltan, maliyetleri düşüren ve iş akışını hızlandıran size özel üretken yapay zeka operasyonları.",
+      badge: "Kurumsal Çözümler",
+      link: "Detaylı Bilgi →",
+    },
+  },
+  howItWorks: {
+    title: "Nasıl Çalışır?",
+    step1: { title: "İhtiyacını Anlat", desc: "WhatsApp'tan veya formdan yaz." },
+    step2: { title: "Demo Hazırlarız", desc: "48 saat içinde sektörüne özel demo." },
+    step3: { title: "Yayına Alırız", desc: "5-7 iş günü içinde sistem canlıya geçer." },
+  },
+  portfolio: {
+    title: "Referans Çalışmalar",
+    projects: [
+      { title: "Premium VIP Transfer", badge: "WhatsApp AI Demo" },
+      { title: "Villa İnşaat Serisi", badge: "AI Video / Reels" },
+      { title: "Mimari Arsa Render", badge: "Arsai Görselleştirme" },
+      { title: "Sürücü Kursu Botu", badge: "WhatsApp Chatbot" },
+    ],
+    seeAll: "Tüm Projeler",
+  },
+  contact: {
+    title: "Ücretsiz Demo İsteyin",
+    subtitle: "48 saat içinde işletmenize özel demo hazırlıyoruz.",
+    fields: {
+      fullName: "Ad Soyad",
+      businessName: "İşletme Adı",
+      sector: "Sektör",
+      whatsapp: "WhatsApp Numarası",
+      serviceInterest: "İlgilendiğiniz Hizmet",
+    },
+    sectors: ["Konaklama", "Emlak", "Sürücü Kursu", "Diğer"],
+    services: ["WhatsApp AI", "AI Video", "Arsai", "Hepsi"],
+    submit: "Demo İste",
+    successMsg: "Teşekkürler! 48 saat içinde WhatsApp'tan dönüş yapacağız.",
+    whatsappDirect: "Hemen Yaz →",
+  },
+  footer: {
+    tagline: "İşini yapay zeka ile büyüt.",
+    services: "Hizmetler",
+    portfolio: "Portföy",
+    privacy: "Gizlilik Politikası",
+    copyright: "© 2025 Ainovas · Global",
+  }
+};
